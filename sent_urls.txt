@@ -247,3 +247,8 @@ https://tproger.ru/news/agenty-v-deepmind-sami-rasporyazhayutsya-chastyu-vychisl
 https://habr.com/ru/articles/1112646/?utm_campaign=1112646&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
 https://habr.com/ru/articles/1112364/?utm_campaign=1112364&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1113448/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113448
+https://tproger.ru/news/mogli-li-ii-laboratorii-najti-sposob-vzlomat-rsa
+https://habr.com/ru/articles/1113584/?utm_campaign=1113584&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html
+https://habr.com/ru/articles/1113434/?utm_campaign=1113434&utm_source=habrahabr&utm_medium=rss
