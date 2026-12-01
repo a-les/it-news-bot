@@ -271,3 +271,8 @@ https://habr.com/ru/articles/1113374/?utm_campaign=1113374&utm_source=habrahabr&
 https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html
 https://habr.com/ru/articles/1111470/?utm_campaign=1111470&utm_source=habrahabr&utm_medium=rss
 https://habr.com/ru/articles/1113816/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113816
+https://habr.com/ru/companies/ruvds/articles/1113270/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113270
+https://tproger.ru/news/usb2shell-usb-ustrojstvo-vypolnilo-komandu-ot-root-na-yadre-debi
+https://habr.com/ru/articles/1113812/?utm_campaign=1113812&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html
+https://habr.com/ru/companies/otus/articles/1110888/?utm_campaign=1110888&utm_source=habrahabr&utm_medium=rss
