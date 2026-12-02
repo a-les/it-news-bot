@@ -291,3 +291,10 @@ https://tproger.ru/news/flipper-one-poluchit-4-gb-ozu-v-baze-vmesto-obeshhannyh-
 https://habr.com/ru/companies/ruvds/articles/1112016/?utm_campaign=1112016&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
 https://habr.com/ru/articles/1113804/?utm_campaign=1113804&utm_source=habrahabr&utm_medium=rss
+https://www.aboutamazon.com/amazon-ergo
+https://tproger.ru/articles/jq-primery-komand-dlya-razbora-json-i-filtracii-cherez-select
+https://habr.com/ru/companies/selectel/articles/1112698/?utm_campaign=1112698&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html
+https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html
+https://habr.com/ru/articles/1114602/?utm_campaign=1114602&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/companies/selectel/articles/1112752/?utm_campaign=1112752&utm_source=habrahabr&utm_medium=rss
