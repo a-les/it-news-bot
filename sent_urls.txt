@@ -315,3 +315,9 @@ https://habr.com/ru/articles/1115424/?utm_campaign=1115424&utm_source=habrahabr&
 https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
 https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html
 https://habr.com/ru/articles/1115660/?utm_campaign=1115660&utm_source=habrahabr&utm_medium=rss
+https://www.superlogical.com/updates/rex-available-to-everyone
+https://blog.cloudflare.com/project-quantum-leap/
+https://tproger.ru/articles/kak-rastyot-verifikator-v-yadro-chego-zhdut-ot-dzhuna-midla-i-sen
+https://habr.com/ru/articles/1114822/?utm_campaign=1114822&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+https://habr.com/ru/articles/1115194/?utm_campaign=1115194&utm_source=habrahabr&utm_medium=rss
