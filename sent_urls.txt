@@ -309,3 +309,9 @@ https://tproger.ru/articles/pochemu-vse-prilozheniya-stali-odinakovymi-i-chto-s-
 https://habr.com/ru/companies/ruvds/articles/1108018/?utm_campaign=1108018&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html
 https://habr.com/ru/companies/kaspersky/articles/1114916/?utm_campaign=1114916&utm_source=habrahabr&utm_medium=rss
+https://openeurollm.eu/blog/prelude-announcement
+https://tproger.ru/news/sotrudnik-3-deno-rasskazal-o-zakate-rantajma-i-uhode-komandy-v
+https://habr.com/ru/articles/1115424/?utm_campaign=1115424&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
+https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html
+https://habr.com/ru/articles/1115660/?utm_campaign=1115660&utm_source=habrahabr&utm_medium=rss
