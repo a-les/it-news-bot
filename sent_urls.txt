@@ -331,3 +331,9 @@ https://tproger.ru/news/composer-ispravil-uyazvimost-a-pnpm-uv-mise-i-bundler-uz
 https://habr.com/ru/articles/1115962/?utm_campaign=1115962&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
 https://habr.com/ru/articles/1116140/?utm_campaign=1116140&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/companies/timeweb/articles/1116230/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116230
+https://tproger.ru/news/minisign-2-dobavil-postkvantovye-podpisi-slh-dsa-s-klyuchami-po-32
+https://habr.com/ru/articles/1115188/?utm_campaign=1115188&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+https://habr.com/ru/articles/1115310/?utm_campaign=1115310&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1115312/?utm_campaign=1115312&utm_source=habrahabr&utm_medium=rss
