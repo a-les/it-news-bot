@@ -348,3 +348,8 @@ https://tproger.ru/news/google-openai-i-anthropic-zamorozili-ii-kriptoissledovan
 https://habr.com/ru/companies/mws/articles/1111262/?utm_campaign=1111262&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
 https://habr.com/ru/articles/1116416/?utm_campaign=1116416&utm_source=habrahabr&utm_medium=rss
+https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+https://tproger.ru/articles/vnedryaem-ii-v-processy-kompanii-kak-podgotovitsya-i-sdelat-ub
+https://habr.com/ru/articles/1115996/?utm_campaign=1115996&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html
+https://habr.com/ru/articles/1116666/?utm_campaign=1116666&utm_source=habrahabr&utm_medium=rss
