@@ -361,3 +361,13 @@ https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
 https://habr.com/ru/companies/bhv_publishing/articles/1117008/?utm_campaign=1117008&utm_source=habrahabr&utm_medium=rss
 https://habr.com/ru/articles/1116762/?utm_campaign=1116762&utm_source=habrahabr&utm_medium=rss
 https://habr.com/ru/companies/yadro/articles/1115932/?utm_campaign=1115932&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1116978/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116978
+https://habr.com/ru/articles/1117170/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117170
+https://habr.com/ru/companies/ruvds/articles/1115696/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115696
+https://habr.com/ru/companies/wirenboard/articles/1117092/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117092
+https://tproger.ru/articles/ii-piwet-testy-chto-delat-s-instrumentami-testirovaniya
+https://habr.com/ru/companies/jetinfosystems/articles/1117242/?utm_campaign=1117242&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html
+https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+https://habr.com/ru/companies/ru_mts/articles/1114224/?utm_campaign=1114224&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1117150/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117150
