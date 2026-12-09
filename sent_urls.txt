@@ -371,3 +371,8 @@ https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html
 https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
 https://habr.com/ru/companies/ru_mts/articles/1114224/?utm_campaign=1114224&utm_source=habrahabr&utm_medium=rss
 https://habr.com/ru/articles/1117150/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117150
+https://habr.com/ru/articles/1117338/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117338
+https://tproger.ru/articles/kak-rabotat-s-putyami-i-fajlami-v-python-cherez-pathlib
+https://habr.com/ru/articles/1117024/?utm_campaign=1117024&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
+https://habr.com/ru/articles/1117168/?utm_campaign=1117168&utm_source=habrahabr&utm_medium=rss
