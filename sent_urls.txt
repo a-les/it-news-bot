@@ -376,3 +376,11 @@ https://tproger.ru/articles/kak-rabotat-s-putyami-i-fajlami-v-python-cherez-path
 https://habr.com/ru/articles/1117024/?utm_campaign=1117024&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
 https://habr.com/ru/articles/1117168/?utm_campaign=1117168&utm_source=habrahabr&utm_medium=rss
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+https://news.ycombinator.com/item?id=50808749
+https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+https://openrouter.ai/state-of-ai/2026
+https://tproger.ru/articles/kak-ispravit-typeerror-nonetype-object-is-not-subscriptable-v-p
+https://habr.com/ru/articles/1117596/?utm_campaign=1117596&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+https://habr.com/ru/articles/1116592/?utm_campaign=1116592&utm_source=habrahabr&utm_medium=rss
