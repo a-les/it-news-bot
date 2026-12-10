@@ -384,3 +384,8 @@ https://tproger.ru/articles/kak-ispravit-typeerror-nonetype-object-is-not-subscr
 https://habr.com/ru/articles/1117596/?utm_campaign=1117596&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
 https://habr.com/ru/articles/1116592/?utm_campaign=1116592&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1116592/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116592
+https://tproger.ru/news/anthropic-vtroe-snizila-dolyu-otkatov-poka-pr-udvaivalis-kazhdye
+https://habr.com/ru/companies/redatlas/articles/1117596/?utm_campaign=1117596&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
+https://habr.com/ru/articles/1116166/?utm_campaign=1116166&utm_source=habrahabr&utm_medium=rss
