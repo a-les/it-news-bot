@@ -389,3 +389,10 @@ https://tproger.ru/news/anthropic-vtroe-snizila-dolyu-otkatov-poka-pr-udvaivalis
 https://habr.com/ru/companies/redatlas/articles/1117596/?utm_campaign=1117596&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
 https://habr.com/ru/articles/1116166/?utm_campaign=1116166&utm_source=habrahabr&utm_medium=rss
+https://soghoian.net/blog/internet-needs-new-locks/
+https://tproger.ru/articles/parsing-shein-na-python-tri-platya-so-skidkoj-38
+https://habr.com/ru/articles/1117894/?utm_campaign=1117894&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/companies/redatlas/articles/1116862/?utm_campaign=1116862&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html
+https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
+https://habr.com/ru/companies/alfa/articles/1117288/?utm_campaign=1117288&utm_source=habrahabr&utm_medium=rss
