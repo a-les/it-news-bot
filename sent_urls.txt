@@ -396,3 +396,10 @@ https://habr.com/ru/companies/redatlas/articles/1116862/?utm_campaign=1116862&ut
 https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html
 https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
 https://habr.com/ru/companies/alfa/articles/1117288/?utm_campaign=1117288&utm_source=habrahabr&utm_medium=rss
+https://hyperknot.com/blog/github-sponsors-fee-bug/
+https://tproger.ru/articles/prompty-dlya-prezentacij-12-gotovyh-zaprosov-dlya-chatgpt-deepse
+https://tproger.ru/articles/pochemu-prosto-vstavit-tekst-v-slajdy-ne-rabotaet-i-chto-delaet-i
+https://tproger.ru/articles/pyat-owibok-nachinayushhego-timlida-v-epohu-ii
+https://habr.com/ru/articles/1118542/?utm_campaign=1118542&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117542/?utm_campaign=1117542&utm_source=habrahabr&utm_medium=rss
