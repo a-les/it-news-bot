@@ -403,3 +403,10 @@ https://tproger.ru/articles/pyat-owibok-nachinayushhego-timlida-v-epohu-ii
 https://habr.com/ru/articles/1118542/?utm_campaign=1118542&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
 https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117542/?utm_campaign=1117542&utm_source=habrahabr&utm_medium=rss
+https://www.ff.bio/ui/evangelion
+https://twitter.com/franzbruckhoff/status/2130839147124519241
+https://tproger.ru/articles/kak-ponyat-chto-yazykovaya-model-uchitsya-esli-rezultat-testa-per
+https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117602/?utm_campaign=1117602&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
+https://habr.com/ru/articles/1118208/?utm_campaign=1118208&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/companies/haulmont/articles/1118010/?utm_campaign=1118010&utm_source=habrahabr&utm_medium=rss
