@@ -415,3 +415,8 @@ https://tproger.ru/news/openai-vypustila-gpt-6-3-astra-kakoj-uroven-rassuzhdenij
 https://habr.com/ru/articles/1118712/?utm_campaign=1118712&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
 https://habr.com/ru/companies/tbank/articles/1117812/?utm_campaign=1117812&utm_source=habrahabr&utm_medium=rss
+https://openai.com/index/introducing-gpt-6-3-astra/
+https://tproger.ru/news/microsoft-vypustila-prevyu-wsl-3-1-0-linux-mawinu-mozhno-ne-vykl
+https://habr.com/ru/companies/selectel/articles/1118372/?utm_campaign=1118372&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+https://habr.com/ru/companies/sberbank/articles/1115480/?utm_campaign=1115480&utm_source=habrahabr&utm_medium=rss
