@@ -4,6 +4,16 @@ on:
   # Запуск строго через cron-job.org в 07:00 и 19:00 (без задержек очередей GitHub)
   # и ручная кнопка запуска в интерфейсе GitHub
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Режим дайджеста (auto = по времени UTC+6)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - morning
+          - evening
 
 permissions:
   contents: write
@@ -31,6 +41,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DIGEST_MODE: ${{ github.event.inputs.mode || 'auto' }}
         run: |
           python send_digest.py
 
