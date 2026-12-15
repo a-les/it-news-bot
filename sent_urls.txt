@@ -520,3 +520,14 @@ https://dev.to/yapsgg/i-open-sourced-my-floraai-alternative-300-ai-models-on-one
 https://dev.to/hisashispace/i-ran-claudes-frontend-design-skill-on-my-own-app-heres-the-before-and-after-37f5
 https://dev.to/yorozuyait/i-gave-an-ai-agent-three-tasks-it-finished-them-and-i-still-had-to-check-everything-3an9
 https://dev.to/sridhar_s_dfc5fa7b6b295f9/the-2026-ai-engineer-field-guide-rag-agents-langgraph-strands-mcp-agentcore-foundry-5522
+https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
+https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+https://www.ixbt.com/news/2026/12/14/bystraia-sputnikovaia-sviaz-za-60-sekund-pervye-polzovateli-polucili-noveisie-tarelki-starlink-mini-2.html
+https://www.ixbt.com/news/2026/12/14/kometa-c2024-t5-atlas-dostigla-maksimuma-iarkosti.html
+https://www.ixbt.com/news/2026/12/14/samsung-bolse-ne-budet-obnovliat-tri-populiarnyx-biudzetnyx-smartfona.html
+https://habr.com/ru/companies/ydb/articles/1054428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1054428
+https://habr.com/ru/articles/1119608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119608
+https://habr.com/ru/companies/ruvds/articles/1111844/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111844
+https://habr.com/ru/articles/1120002/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120002
+https://habr.com/ru/companies/yandex/articles/1118376/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118376
+https://tproger.ru/news/deepseek-vypustila-flash-1214-i-pereklyuchila-na-neyo-api-deepseek
