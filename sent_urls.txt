@@ -596,3 +596,17 @@ https://dev.to/mrzaizai2k/an-ai-agent-that-grades-itself-self-evaluation-loops-a
 https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn
 https://habr.com/ru/articles/1119526/?utm_campaign=1119526&utm_source=habrahabr&utm_medium=rss
 https://habr.com/ru/articles/1119590/?utm_campaign=1119590&utm_source=habrahabr&utm_medium=rss
+https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/
+https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
+https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse
+https://www.ixbt.com/news/2026/12/17/krupneisii-v-mire-neitrinnyi-teleskop-icecube-na-iuznom-poliuse-uvelicat-rassiriat-v-vosem-raz-on-smozet-obnaruzivat-do-100-raz-bolse-neitrino.html
+https://www.ixbt.com/news/2026/12/17/u-ocerednoi-geforce-rtx-5090-rasplavilsia-kabel-pitaniia-no-videokarta-ucelela-na-etot-raz-vysel-iz-stroia-blok-pitaniia-corsair.html
+https://www.ixbt.com/news/2026/12/17/starlink-znacitelno-operezaet-ast-spacemobile-v-sputnikovom-internete-dlia-smartfonov-issledovanie-ookla.html
+https://www.ixbt.com/news/2026/12/17/xiaomi-vyvodit-na-globalnyi-rynok-biudzetnye-qled-televizory-v-lineike-tv-f-pro-e-7-modelei-s-ekranami-diagonaliu-ot-32-do-85-diuimov.html
+https://www.ixbt.com/news/2026/12/17/6200-novyx-obieektov-v-solnecnoi-sisteme-za-mesiac-raboty-observatoriia-very-rubin-obnaruzila-tysiaci-tel.html
+https://habr.com/ru/companies/bastion/articles/1117112/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117112
+https://habr.com/ru/articles/1120870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120870
+https://habr.com/ru/companies/timeweb/articles/1114204/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114204
+https://habr.com/ru/companies/ruvds/articles/1120316/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120316
+https://habr.com/ru/companies/yandex/articles/1118432/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118432
+https://tproger.ru/news/google-vypustila-gemini-agent-vhod-bez-parolya-no-s-podtverzhden
