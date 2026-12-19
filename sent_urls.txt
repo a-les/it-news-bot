@@ -664,3 +664,14 @@ https://tproger.ru/articles/bluetooth-na-hakintowe-chto-kupit-i-kak-podklyuchit
 https://tproger.ru/articles/formu-zapolnil-ii-agent-pustoe-imya-ego-ostanovilo-soglasie-s-o
 https://tproger.ru/articles/tri-povtora-za-12-minut-klyuch-idempotentnosti-protiv-dvojnyh-spi
 https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
+https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+https://www.ixbt.com/news/2026/12/19/samsung-vypustila-dekabrskoe-obnovlenie-dlia-galaxy-a57-galaxy-a56-galaxy-a55-galaxy-a54-galaxy-a37-galaxy-a36-i-galaxy-a35.html
+https://www.ixbt.com/news/2026/12/19/kitaiskie-giganty-v-sfere-ii-pytaiutsia-sokratit-zakupki-pamiati-po-dolgosrocnym-kontraktam.html
+https://www.ixbt.com/news/2026/12/19/cerez-7-mesiacev-posle-anonsa-thinking-machines-zapustila-svoiu-ii-model-rabotaiushhuiu-v-rezime-realnogo-vremeni.html
+https://habr.com/ru/articles/1121878/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121878
+https://habr.com/ru/companies/ruvds/articles/1119138/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119138
+https://habr.com/ru/companies/timeweb/articles/1120608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120608
+https://habr.com/ru/companies/selectel/articles/1117136/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117136
+https://habr.com/ru/companies/ruvds/articles/1116858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116858
+https://tproger.ru/news/anthropic-nauchila-claude-code-razgovarivat-a-opus-5-6-ostayotsya
