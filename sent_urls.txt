@@ -694,3 +694,15 @@ https://dev.to/hisashispace/i-stopped-using-ai-for-3-things-heres-what-happened-
 https://dev.to/kawsarlog/midjourney-medical-an-ai-image-company-is-now-scanning-your-full-body-35cg
 https://dev.to/yukikubota0810/claude-code-model-and-effort-level-choose-by-the-cost-of-being-wrong-3o8o
 https://dev.to/xander-aj3/our-health-ai-reads-your-x-ray-report-not-your-x-ray-where-we-drew-the-line-on-medical-images-4cco
+https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/
+https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+https://www.ixbt.com/news/2026/12/20/one-ui-90-dlia-galaxy-s23-fe-snova-otkladyvaetsia-samsung-vypustila-ocerednoe-obnovlenie-dlia-etoi-modeli-no-eto-vsego-lis-dekabrskii-patc.html
+https://www.ixbt.com/news/2026/12/20/lampocki-bolse-ne-nuzny-ucenye-sozdali-derevo-kotoroe-svetitsia-samo-po-sebe.html
+https://www.ixbt.com/news/2026/12/20/takie-vremena-krupneisii-reteiler-ssa-nacal-prodavat-igrovoi-pk-s-8-gb-ozu-ddr4-i-videokartoi-radeon-rx-9050-s-4-gb-videopamiati-za-850.html
+https://www.ixbt.com/news/2026/12/20/semidiuimovyi-planset-s-linux-aliuminievym-korpusom-i-vozmoznostiu-apgreida-processora-predstavlen-mnt-vector.html
+https://www.ixbt.com/news/2026/12/20/belaz-i-caterpillar-ucites-v-2027-godu-v-kitae-nacnut-vypuskat-100-tonnye-bespilotnye-elektrosamosvaly-bez-kabiny-na-800-voltovoi-platforme-i-s-zariadkoi-za-polcasa.html
+https://habr.com/ru/articles/1122040/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122040
+https://habr.com/ru/companies/bothub/articles/1122308/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122308
+https://tproger.ru/news/issledovatel-zayavil-chto-claude-povtoril-neopublikovannye-rezul
+https://www.ixbt.com/news/2026/12/20/kanada-vpervye-zapustit-taigu-mestnuiu-raketu-s-dvigatelem-napecatannom-na-3d-printere-so-svoei-territorii.html
+https://www.ixbt.com/news/2026/12/20/nelegalnyi-starlink-stal-vtorym-krupneisim-internet-provaiderom-sudana.html
