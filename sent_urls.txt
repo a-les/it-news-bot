@@ -791,3 +791,14 @@ https://habr.com/ru/companies/vk/articles/1121348/?utm_campaign=1121348&utm_sour
 https://habr.com/ru/companies/habr_career/articles/1121762/?utm_campaign=1121762&utm_source=habrahabr&utm_medium=rss
 https://habr.com/ru/companies/sberbank/articles/1119980/?utm_campaign=1119980&utm_source=habrahabr&utm_medium=rss
 https://habr.com/ru/companies/ru_mts/articles/1120818/?utm_campaign=1120818&utm_source=habrahabr&utm_medium=rss
+https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/
+https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
+https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
+https://www.ixbt.com/news/2026/12/22/poxoze-eto-samyi-uspesnyi-zapusk-starship-v-istorii-spacex-vpervye-poimala-uskoritel-super-heavy-v3-vyvela-starship-s43-na-orbitu-i-razvernula-sputniki-starlink.html
+https://www.ixbt.com/news/2026/12/22/v-otvet-na-zaloby-openai-oslabila-ograniceniia-dlia-specialistov-po-kiberbezopasnosti.html
+https://habr.com/ru/articles/1123078/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123078
+https://tproger.ru/articles/skolko-videopamyati-nuzhno-lokalnoj-llm-schitaem-do-skachivaniya
+https://tproger.ru/articles/pochemu-tormozit-programma-v-linux-ishhem-uzkoe-mesto-po-wagam
+https://tproger.ru/news/voxtral-3-1-pochti-vdvoe-rezhe-scribe-v3-owibaetsya-v-russkoj-rechi
