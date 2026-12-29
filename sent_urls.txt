@@ -1130,3 +1130,16 @@ https://tproger.ru/news/fastapi-nauchilsya-otkryvat-funkcii-python-ii-assistenta
 https://www.ixbt.com/news/2026/12/28/kitaicy-xotiat-lovit-rakety-kak-spacex-lovit-starship-suverennyi-analog-basni-mexazilla-prosel-ispytaniia.html
 https://www.ixbt.com/news/2026/12/28/starlink-vzlomali-bez-fiziceskogo-dostupa-k-antenne.html
 https://www.ixbt.com/news/2026/12/28/dzeffri-xinton-predupredil-o-vozmoznom-ii-cernobyle-v-2027-godu-i-predlozil-zapretit-otkrytye-vesa-moshhnyx-modelei.html
+https://dev.to/krisfang/auditing-glipsfigma-context-mcp-165k-stars-2-tools-3-layer-extractors-and-3-real-caveats-kc1
+https://github.com/shinyobjectz/raea
+https://github.com/infiniflow/ragflow
+https://habr.com/ru/articles/1126294/?utm_campaign=1126294&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1125850/?utm_campaign=1125850&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1126268/?utm_campaign=1126268&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1125958/?utm_campaign=1125958&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1124412/?utm_campaign=1124412&utm_source=habrahabr&utm_medium=rss
+https://tproger.ru/articles/ya-ustala-obyasnyat-nejroseti-odno-i-to-zhe-ot-promptov-k-orpo
+https://tproger.ru/articles/kak-sdelat-prezentaciyu-s-nulya-powagovaya-instrukciya-na-primere
+https://tproger.ru/articles/kak-sobrat-ceny-s-sajta-na-python-i-zametit-propuski-v-tablice
+https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
+https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
