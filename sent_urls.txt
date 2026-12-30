@@ -1143,3 +1143,17 @@ https://tproger.ru/articles/kak-sdelat-prezentaciyu-s-nulya-powagovaya-instrukci
 https://tproger.ru/articles/kak-sobrat-ceny-s-sajta-na-python-i-zametit-propuski-v-tablice
 https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
 https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
+https://tproger.ru/news/hakery-ispolzuyut-uyazvimost-v-serverah-ii-agenta-ui-tars
+https://tproger.ru/news/zloumywlenniki-ispolzuyut-uyazvimost-v-vpn-wlyuzah-sonicwall-sma
+https://tproger.ru/news/mistral-ai-predupredila-o-vzlome-pesochnic-ii-agenta-vibe
+https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
+https://www.ixbt.com/news/2026/12/29/ucenye-sozdali-sieedobnye-batareiki-v-forme-spagetti-oni-pitaiut-medicinskie-implanty-iznutri-organizma.html
+https://www.ixbt.com/news/2026/12/29/nasa-profinansirovalo-razrabotku-sistemy-dlia-pogruzeniia-astronavtov-v-spiacku-po-puti-na-mars-proekt-stash-peresel-ko-vtoroi-faze.html
+https://www.ixbt.com/news/2026/12/29/cernaia-dyra-razognala-oblaka-gaza-pocti-30-svetovyx-let-astronomy-vpervye-prosledili-takoi-vybros-u-mikrokvazara.html
+https://www.ixbt.com/news/2026/12/29/u-google-poxitili-kod-modelei-gemini-4-carbon-i-hydrogen.html
+https://habr.com/ru/articles/1126346/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126346
+https://habr.com/ru/articles/1126140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126140
+https://habr.com/ru/companies/ruvds/articles/1106002/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106002
+https://habr.com/ru/articles/1126692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126692
+https://habr.com/ru/articles/1126758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126758
+https://tproger.ru/news/posredniki-mogut-prodavat-dialogi-s-claude-dlya-obucheniya-drugih
