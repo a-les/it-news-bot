@@ -1157,3 +1157,17 @@ https://habr.com/ru/companies/ruvds/articles/1106002/?utm_source=habrahabr&utm_m
 https://habr.com/ru/articles/1126692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126692
 https://habr.com/ru/articles/1126758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126758
 https://tproger.ru/news/posredniki-mogut-prodavat-dialogi-s-claude-dlya-obucheniya-drugih
+https://simonwillison.net/2026/Dec/30/helen-toner/
+https://simonwillison.net/2026/Dec/30/jarvis/
+https://simonwillison.net/2026/Dec/30/amos-wenger/
+https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
+https://dev.to/zubair933/handling-long-running-mcp-tool-calls-with-progress-notifications-3o15
+https://github.com/cursor/plugins
+https://habr.com/ru/articles/1126904/?utm_campaign=1126904&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1126350/?utm_campaign=1126350&utm_source=habrahabr&utm_medium=rss
+https://tproger.ru/articles/krakozyabry-vmesto-russkih-bukv-otkuda-berutsya-i-kak-vernut-tek
+https://tproger.ru/articles/korporativnyj-ii-bez-migracii-gpu-llm-i-zashhita-persdannyh-s-by
+https://tproger.ru/news/sber-otkryl-kod-i-vesa-kandinsky-3d-dlya-sozdaniya-3d-modelej-po-i
+https://tproger.ru/news/v-teste-utilita-telemetrii-intel-zapisala-na-ssd-11-5-gb-za-sutk
+https://tproger.ru/news/v-rossii-dva-prototipa-kvantovyh-kompyuterov-doveli-do-100-i-102
+https://tproger.ru/articles/domawnij-server-iz-starogo-noutbuka-obshhaya-papka-i-rezervnye-kop
