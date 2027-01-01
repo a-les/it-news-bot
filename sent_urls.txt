@@ -1219,3 +1219,17 @@ https://tproger.ru/news/google-s-1-yanvarya-udvoit-ceny-na-api-gemini-3-8-flash-
 https://tproger.ru/news/openai-poobeshhala-eshhyo-raz-sbrosit-limity-codex-pod-novyj-god
 https://tproger.ru/news/yandeks-otklyuchil-svoi-reklamnye-ssylki-v-telegram-i-na-youtube
 https://tproger.ru/news/android-v-kalifornii-i-brazilii-otvetit-na-zaprosy-o-vozrastnoj
+https://simonwillison.net/2027/Jan/1/ben-collins/
+https://simonwillison.net/2026/Dec/31/unkernel/
+https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+https://dev.to/tarleaks/the-first-hour-of-the-day-belongs-to-searching-it-doesnt-have-to-42ag
+https://dev.to/dukeonai/claude-sent-chat-titles-to-its-fraud-vendor-by-mistake-what-to-do-2l06
+https://github.com/physicsdolphin/nv-uefi-unlocker
+https://github.com/firecrawl/firecrawl
+https://habr.com/ru/articles/1127094/?utm_campaign=1127094&utm_source=habrahabr&utm_medium=rss
+https://habr.com/ru/articles/1126358/?utm_campaign=1126358&utm_source=habrahabr&utm_medium=rss
+https://tproger.ru/news/dlya-mac-na-apple-silicon-vywel-otkrytyj-drajver-vnewnih-videokar
+https://tproger.ru/news/v-teste-codex-desktop-otpravlyal-diffy-pri-otklyuchyonnoj-lokalnoj
+https://tproger.ru/articles/kak-hranit-proveryat-i-vypuskat-prompty-sem-instrumentov-i
+https://dev.to/evayde/ai-prompt-monitoring-why-visibility-scores-alone-rarely-tell-you-what-to-fix-3a2
+https://dev.to/phongdesigns/claude-design-write-down-what-you-wont-take-from-each-reference-5d67
